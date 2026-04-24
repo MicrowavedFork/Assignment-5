@@ -1,0 +1,12 @@
+.Authentication {
+    display: flex;
+    align-items: center;
+    min-height: calc(100vh - 48px);
+}
+
+mat-card {
+    max-width: 300px;
+}
+mat-form-field {
+    margin-bottom: 15px;
+}

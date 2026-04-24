@@ -1,0 +1,26 @@
+button.active {
+    border-radius: 5px;
+}
+
+.spacing {
+    flex: 1 1 auto;
+}
+
+.nav {
+  border-bottom: 1px solid lime;
+  background: linear-gradient(180deg,rgba(148, 156, 148, 1) 0%, rgba(6, 105, 4, 1) 100%);
+}
+
+.surround {
+    border-width: 5px;
+    border-width: 5px;
+    border-radius: 1px;
+    
+}
+
+.logout {
+    color:silver
+}
+.content{
+    padding-top: 60px;
+}

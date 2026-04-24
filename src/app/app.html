@@ -1,0 +1,13 @@
+<mat-toolbar color="primary" class="nav" [@ngIf]="auth.user()">
+  <span>Budget Tracker</span>
+  <span></span>
+  <button mat-button class="surround" routerLink="/dashboard" routerLinkActive="active">Dashboard</button>
+  <button mat-button class="surround" routerLink="/transactions" routerLinkActive="active">Transactions</button>
+  <button mat-button class="surround" routerLink="/categories" routerLinkActive="active">Categories</button>
+  <button mat-button class="surround" routerLink="/profile" routerLinkActive="active">Profile</button>
+  <span class="spacing"></span>
+  <button class="logout" mat-button (click)="logout()">Logout</button>
+</mat-toolbar>
+<div class="content">
+<router-outlet></router-outlet>
+</div>

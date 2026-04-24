@@ -1,0 +1,36 @@
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Comic Sans MS', 'Comic Sans', cursive;
+}
+
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 96px 32px 32px;
+  box-sizing: border-box;
+}
+
+
+
+mat-card {
+  margin-bottom: 24px;
+  box-sizing: border-box;
+}
+
+
+mat-list-item {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+
+button[mat-raised-button] {
+  margin-right: 8px;
+}
+
+button[mat-button] {
+  margin-left: 4px;
+}
+
